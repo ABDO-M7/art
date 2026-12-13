@@ -1,0 +1,19 @@
+*,*::before,*::after{box-sizing:border-box}
+:root{--bg:#fff;--ink:#121212;--mute:#686868;--line:#e6e5e1;--tile:#f3f2ee;--accent:#1d3fd1;
+--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+--max:1320px;--pad:clamp(1.25rem,4vw,3rem)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.2em}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;margin:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.btn{display:inline-flex;align-items:center;font:600 .95rem var(--sans);padding:.85rem 1.5rem;border-radius:999px;border:1px solid currentColor;text-decoration:none;background:none;color:inherit;cursor:pointer;transition:background .2s,color .2s}
+.btn.solid{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.solid:hover{background:#000}
+.btn.light{background:#fff;color:#111;border-color:#fff}
+.btn:not(.solid):not(.light):hover{background:var(--ink);color:#fff}
+.btn.ghost:hover{background:#fff;color:#111}
+.muted{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
